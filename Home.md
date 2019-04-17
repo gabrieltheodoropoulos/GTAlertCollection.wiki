@@ -1,4 +1,6 @@
-# GTAlertCollection How-To
+# GTAlertCollection Wiki
+
+This page contains general guidelines on how to use GTAlertCollection in your projects. Use the links on the right to visit all GTAlertCollection wiki pages.
 
 ## Available alert types
 
